@@ -1,0 +1,80 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.25rem;
+
+    /* Brand palette — OKLCH */
+    /* Ivory #F4F2EF */
+    --background: 0.963 0.006 85;
+    /* Charcoal #363330 */
+    --foreground: 0.225 0.008 50;
+    /* Ivory card */
+    --card: 0.963 0.006 85;
+    --card-foreground: 0.225 0.008 50;
+    --popover: 0.975 0.005 85;
+    --popover-foreground: 0.225 0.008 50;
+    /* Terracotta #C97D4A */
+    --primary: 0.618 0.13 47;
+    --primary-foreground: 0.985 0.002 85;
+    /* Sandy beige #CBB185 */
+    --secondary: 0.745 0.06 75;
+    --secondary-foreground: 0.225 0.008 50;
+    /* Light taupe muted */
+    --muted: 0.905 0.012 75;
+    --muted-foreground: 0.435 0.022 55;
+    /* Accent = terracotta tint */
+    --accent: 0.88 0.022 60;
+    --accent-foreground: 0.225 0.008 50;
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* Taupe border #D8CBB8 */
+    --border: 0.825 0.024 70;
+    --input: 0.825 0.024 70;
+    --ring: 0.618 0.13 47;
+    --chart-1: 0.618 0.13 47;
+    --chart-2: 0.745 0.06 75;
+    --chart-3: 0.435 0.022 55;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+    --sidebar: 0.963 0.006 85;
+    --sidebar-foreground: 0.225 0.008 50;
+    --sidebar-primary: 0.618 0.13 47;
+    --sidebar-primary-foreground: 0.985 0.002 85;
+    --sidebar-accent: 0.88 0.022 60;
+    --sidebar-accent-foreground: 0.225 0.008 50;
+    --sidebar-border: 0.825 0.024 70;
+    --sidebar-ring: 0.618 0.13 47;
+
+    /* Brand custom tokens */
+    --ivory: 0.963 0.006 85;
+    --sandy: 0.745 0.06 75;
+    --terracotta: 0.618 0.13 47;
+    --charcoal: 0.225 0.008 50;
+    --warm-gray: 0.435 0.022 55;
+    --taupe: 0.825 0.024 70;
+    --footer-bg: 0.745 0.06 75;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: "Playfair Display", serif;
+  }
+}
